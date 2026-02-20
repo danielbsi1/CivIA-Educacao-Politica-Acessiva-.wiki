@@ -1,16 +1,26 @@
-# Bem-vindo ao post inicial da Wiki do Projeto Integrador!!!
-## O que é este projeto?
- Esse projeto em grupo é uma atividade em grupo passada pelo professor Leonardo Melo de Medeiros, que tem como objetivo criar uma "plataforma gratuita e de código aberto, denominada CívIA, voltada ao apoio da sociedade no acesso a informações sobre serviços públicos e direitos sociais".
+# CívIA: Educação Política Acessível
 
-## participantes:
-•Daniel Costa Alencar
 
-•Calebe Almeida Melo
+## Sobre o Projeto
 
-•Jose Pedro Costa Duda
+O **CívIA** é uma plataforma de dedicada a democratizar o acesso à educação política. Nosso objetivo é transformar conteúdos complexos em uma jornada de aprendizado intuitiva, capacitando cidadãos a compreenderem a estrutura do Estado e a exercerem sua cidadania de forma plena.
 
-•Mateus Alves dos Santos
+## Integração com Inteligência Artificial
 
-•Matheus Willian do Nascimento Oliveira
+O grande diferencial do **CívIA** é o uso de IA como uma **ponte pedagógica**. O sistema não apenas entrega conteúdo, mas atuará como um tutor ativo.
 
-•Wylker Esperidião da Silva
+* **Esclarecimento de Dúvidas:** O usuário pode interagir com os textos, solicitando explicações simplificadas sobre termos técnicos ou históricos.
+* **Revisão Dinâmica:** A IA revisita o material consumido, ajudando o estudante a fixar conceitos.
+* **Acessibilidade Linguística:** Tradução automática de termos do "juridiquês" para uma linguagem clara e acessível a qualquer nível de escolaridade.
+
+## Equipe e Funções
+
+| Membro | Função |
+| --- | --- |
+| **Matheus Willian do Nascimento Oliveira** | Gerente de Projeto |
+| **Davi da Silva Ferreira** | Designer UI/UX |
+| **Mateus Alves da Silva** | Desenvolvedor Front-End |
+| **Daniel Costa Alencar** | Desenvolvedor Front-End |
+| **Caleb Almeida Melo** | Desenvolvedor Back-End |
+| **Wylker Esperidião da Silva** | Desenvolvedor Back-End |
+| **José Pedro Costa Duda** | Engenheiro de Qualidade & QA/Tester |
