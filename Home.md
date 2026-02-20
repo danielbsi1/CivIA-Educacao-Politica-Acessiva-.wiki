@@ -19,7 +19,7 @@ O grande diferencial do **CívIA** é o uso de IA como uma **ponte pedagógica**
 | --- | --- |
 | **Matheus Willian do Nascimento Oliveira** | Gerente de Projeto |
 | **Davi da Silva Ferreira** | Designer UI/UX |
-| **Mateus Alves da Silva** | Desenvolvedor Front-End |
+| **Mateus Alves dos Santos** | Desenvolvedor Front-End |
 | **José Pedro Costa Duda** | Desenvolvedor Front-End |
 | **Caleb Almeida Melo** | Desenvolvedor Back-End |
 | **Wylker Esperidião da Silva** | Desenvolvedor Back-End |
