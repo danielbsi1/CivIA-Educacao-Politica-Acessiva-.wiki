@@ -32,6 +32,6 @@ O grande diferencial do **CívIA** é o uso de IA como uma **ponte pedagógica**
 -- | -- | --
 Gerente de Projeto | Matheus Willian | Liderança estratégica, facilitação da comunicação entre áreas e garantia do alinhamento com os objetivos de extensão.
 Designer UI/UX | Davi da Silva | Criação da identidade visual, desenho da jornada do usuário, prototipagem de alta fidelidade e garantia de que a interface seja inclusiva e acessível.
-Desenvolvedores Front-End | Mateus Alves e Daniel Costa | Implementação da interface visual, garantia de responsividade (mobile/desktop), acessibilidade técnica e integração com os serviços do back-end.
+Desenvolvedores Front-End | Mateus Alves e João Pedro | Implementação da interface visual, garantia de responsividade (mobile/desktop), acessibilidade técnica e integração com os serviços do back-end.
 Desenvolvedores Back-End | Caleb Almeida e Wylker Esperidião | Construção da lógica de negócio, arquitetura do banco de dados, integração com modelos de Inteligência Artificial e segurança da informação.
-Engenheiro de Qualidade / QA | José Pedro | Definição de critérios de aceitação, execução de testes (manuais e automatizados), monitoramento de bugs e validação final da entrega técnica.
+Engenheiro de Qualidade / QA | Daniel Alencar | Definição de critérios de aceitação, execução de testes (manuais e automatizados), monitoramento de bugs e validação final da entrega técnica.
